@@ -18,6 +18,3 @@ Dans le cadre éducatif nous fournissons ci-dessous les mots de passe des divers
 - V5 - 1234
 - A4 - 0000
 - A5 - 0000
-<br>
-<br>
-[Retour](https://github.com/NathanBourdere/SAE3.05_grp_NathanBourdere_2A/wiki/Home/)
