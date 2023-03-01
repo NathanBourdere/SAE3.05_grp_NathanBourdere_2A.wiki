@@ -9,6 +9,14 @@ _Vue du menu administrateur du site Vacat'O._
 <br>
 Ici, vous aurez accès aux autres pages utiles à la gestion des vacataire comme voir les candidats et leurs informations, voir tous les cours assignés à des vacataires ou encore inscrire un vacataire.
 ## Candidats
-En cliquant sur le bouton "Voir les candidats", vous serez redirigé sur la page où vous trouverez la liste de tout les candidats au poste de vacataire. Pour consulter le dossier d'un vacataire plus en détail, vous devrez cliquer sur le statut 
+En cliquant sur le bouton "Voir les candidats", vous serez redirigé sur la page où vous trouverez la liste de tout les candidats au poste de vacataire. Pour consulter le dossier d'un vacataire plus en détail, vous devrez cliquer sur le statut.
+<br>
+<br>
+![candidats](https://i.imgur.com/sDvYqVb.png)
+<br>
+_Vue de la page des candidats du site Vacat'O._
+<br>
+<br>
+Vous pouvez ici aussi trier les dossiers de manières diverses et variées en utilisant le menu déroulant "Trier les dossiers". Pour simplement simplifier la vue et n'afficher que les dossiers d'un certain type vous pouvez utiliser le menu déroulant nommé "Filtrer les dossiers". Quand vous avez modifié les valeurs d'un ou des menus déroulant cité précédemment, vous devrez appuyer sur le bouton "Submit Query" situé juste en dessous pour mettre à jour le rendu de la liste des dossiers.
 ## Cours
 ## Inscription vacataire
