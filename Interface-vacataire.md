@@ -36,7 +36,18 @@ Dans le premier rectangle, celui en haut de la page, vous pourrez renseigner vos
 <br>
 <insérer image>
 <br>
-_Disponibilités récurrentes de la page de disponibilités du vacataire du site Vacat'O._
+_Disponibilités récurrentes de la page des disponibilités du vacataire du site Vacat'O._
 ### Disponibilités par date
 Dans le second rectangle, celui en bas de la page, vous pourrez préciser vos disponibilités non récurrentes. Vous aurez simplement à renseigner une date en particulier ainsi qu'un créneau horaire pour ce jour.
+<br>
+<br>
+<insérer image>
+<br>
+_Disponibilités non récurrentes de la page des disponibilités du vacataire du site Vacat'O._
 ## Matières
+En cliquant sur le bouton "Modifier ses matières" du menu, vous serez redirigé sur la page pour ajouter et modifier les matières que vous serez apte à enseigner.
+<br>
+<br>
+<insérer image>
+<br>
+_Vue de la page de consultation, de modification et d'ajout des matières du vacataire du site Vacat'O._
