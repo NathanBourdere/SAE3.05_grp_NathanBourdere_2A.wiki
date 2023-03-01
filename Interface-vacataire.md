@@ -48,6 +48,6 @@ _Disponibilités non récurrentes de la page des disponibilités du vacataire du
 En cliquant sur le bouton "Modifier ses matières" du menu, vous serez redirigé sur la page pour ajouter et modifier les matières que vous serez apte à enseigner.
 <br>
 <br>
-<insérer image>
+![matières](https://i.imgur.com/4GZkv1a.png)
 <br>
 _Vue de la page de consultation, de modification et d'ajout des matières du vacataire du site Vacat'O._
