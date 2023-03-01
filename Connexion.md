@@ -21,5 +21,5 @@ Dans le cadre éducatif nous fournissons ci-dessous les mots de passe des divers
 - V3 - 1234
 - V4 - 1234
 - V5 - 1234
-- A4 - 0000
-- A5 - 0000
+- A4 - 1234
+- A5 - 1234
