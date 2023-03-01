@@ -1,0 +1,1 @@
+Vous pouvez accéder à cette page que vous soyez vacataire ou administrateur. Vous devez bien sûr être enregistré. Pour pouvoir vous rendre sur cette page vous aurez simplement à cliquer sur le logo en haut à droite du site. Ce petit personnage est présent sur toutes les pages du site donc vous pourrez consulter votre profil n'importe quand n'importe où sur le site. 
