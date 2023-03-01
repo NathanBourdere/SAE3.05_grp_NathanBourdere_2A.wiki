@@ -1,4 +1,4 @@
-Vous pouvez accéder à cette page que vous soyez vacataire ou administrateur. Vous devez bien sûr être enregistré. Pour pouvoir vous rendre sur cette page vous aurez simplement à cliquer sur le logo en haut à droite du site. Ce petit personnage est présent sur toutes les pages du site (sauf sur la page profil) donc vous pourrez consulter votre profil n'importe quand n'importe où sur le site.
+Vous pouvez accéder à cette page que vous soyez vacataire ou administrateur. Vous devez bien sûr être enregistré. Pour pouvoir vous rendre sur cette page vous aurez simplement à cliquer sur le logo en haut à droite du site. Ce petit personnage est présent sur toutes les pages du site (sauf sur la page profil) donc vous pourrez consulter votre profil n'importe quand et n'importe où sur le site.
 <br>
 <br>
 ![profil](https://i.imgur.com/A0f4sIL.png)
