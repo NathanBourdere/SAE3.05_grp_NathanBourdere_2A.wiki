@@ -19,4 +19,11 @@ _Vue de la page des candidats du site Vacat'O._
 <br>
 Vous pouvez ici aussi trier les dossiers de manières diverses et variées en utilisant le menu déroulant "Trier les dossiers". Pour simplement simplifier la vue et n'afficher que les dossiers d'un certain type vous pouvez utiliser le menu déroulant nommé "Filtrer les dossiers". Quand vous avez modifié les valeurs d'un ou des menus déroulant cité précédemment, vous devrez appuyer sur le bouton "Submit Query" situé juste en dessous pour mettre à jour le rendu de la liste des dossiers.
 ## Cours
+Pour accéder à cette page, vous devrez cliquer sur le bouton "Voir les cours" du menu administrateur.
+<br>
+<br>
+![cours](https://i.imgur.com/jzdKI78.png)
+<br>
+<br>
+Ici, comme pour la page de consultation des candidats, vous pouvez trier et filtrer la liste des cours. Le premier menu déroulant vous permet de trier les résultats tandis que la seconde vous permet d'afficher uniquement un certain type de cours.
 ## Inscription vacataire
