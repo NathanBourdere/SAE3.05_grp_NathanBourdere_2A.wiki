@@ -7,7 +7,7 @@ En arrivant sur le site, vous vous trouverez sur cette page vous invitant à vou
 _Vue de la page d'accueil du site Vacat'O._
 <br>
 ## Connexion
-Lorsque vous accédez au portail de connexion en cliquant sur le seul bouton disponible sur la page d'accueil vous serez invité à vous connecter. Si vous êtes un vacataire votre identifiant sera sous la forme de "V" suivi d'un nombre. Le mot de passe ainsi que cet identifiant vous a été normalement communiqué par un administrateur. Si vous n'avez pas eu d'identifiant et de mot de passe, contactez un administrateur pour qu'il vous en fournisse. Si vous êtes un administrateur, vous avez déjà obligatoirement un compte. Votre identifiant est de la forme "A" suivi d'un nombre.
+Lorsque vous accédez au portail de connexion en cliquant sur le seul bouton disponible de la page d'accueil vous serez invité à vous connecter. Si vous êtes un vacataire votre identifiant sera sous la forme de "V" suivi d'un nombre. Le mot de passe ainsi que cet identifiant vous a été normalement communiqué par un administrateur. Si vous n'avez pas eu d'identifiant et de mot de passe, contactez un administrateur pour qu'il vous en fournisse. Si vous êtes un administrateur, vous avez déjà obligatoirement un compte. Votre identifiant est de la forme "A" suivi d'un nombre.
 <br>
 <br>
 ![connexion](https://i.imgur.com/tjdEdY5.png)
