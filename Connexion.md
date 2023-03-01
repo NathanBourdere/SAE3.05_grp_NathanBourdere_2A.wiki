@@ -12,10 +12,10 @@ Lorsque vous accèdez au portail de connexion en cliquant sur le seul bouton dis
 <br>
 ![connexion](https://i.imgur.com/tjdEdY5.png)
 <br>
-_Vue de la page de connexion du site Vacat'O_
+_Vue de la page de connexion du site Vacat'O._
 <br>
 <br>
-Dans le cadre éducatif nous fournissons ci-dessous les mots de passe des divers comptes prééxistant que nous avons utilisés pour les tests :
+Dans le cadre éducatif nous fournissons ci-dessous les mots de passe des divers comptes préexistant que nous avons utilisés pour les tests :
 - V1 - 1234
 - V2 - 1234
 - V3 - 1234
