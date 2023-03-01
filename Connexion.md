@@ -1,5 +1,5 @@
 ## Accueil
-En arrivant sur le site, vous vous trouverez sur cette page vous invitant à vous connecter. Le site ne proposant pas de fonctionnalités aux personnes non enregistrés, si vous avez un compte n'hésitez pas a vous connecter.
+En arrivant sur le site, vous vous trouverez sur cette page vous invitant à vous connecter. Le site ne proposant pas de fonctionnalités aux personnes non enregistrées, si vous avez un compte n'hésitez pas a vous connecter.
 <br>
 <br>
 ![accueil](https://i.imgur.com/fP68yB8.png)
