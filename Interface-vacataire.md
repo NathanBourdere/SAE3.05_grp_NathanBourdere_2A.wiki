@@ -27,21 +27,21 @@ _Vue du bas de la page de consultation et d'édition du dossier vacataire du sit
 En cliquant sur le second bouton nommé "Voir ses disponibilités", vous serez redirigé sur la page pour consulter et renseigner vos disponibilités. Ici vous pourrez renseigner deux types de disponibilités. Les disponibilités par période et celle par date.
 <br>
 <br>
-<insérer image>
+![dispo](https://i.imgur.com/jWO5egZ.png)
 <br>
 _Vue de la page des disponibilités du vacataire du site Vacat'O._
 ### Disponibilités par période
-Dans le premier rectangle, celui en haut de la page, vous pourrez renseigner vos disponibilités périodiques. Ici vous pourrez pour un période spécifique préciser un jour de la semaine et un créneau entre deux heures ou vous êtes disponibles. Cette partie est donc pour les dates récurrentes.
+Dans le premier rectangle, celui en haut de la page, vous pourrez renseigner vos disponibilités périodiques. Ici vous pourrez pour un période spécifique préciser un jour de la semaine et un créneau entre deux heures ou vous êtes disponible. Cette partie est donc pour les dates récurrentes.
 <br>
 <br>
-<insérer image>
+![dispo par période](https://i.imgur.com/OmyPQyL.png)
 <br>
 _Disponibilités récurrentes de la page des disponibilités du vacataire du site Vacat'O._
 ### Disponibilités par date
 Dans le second rectangle, celui en bas de la page, vous pourrez préciser vos disponibilités non récurrentes. Vous aurez simplement à renseigner une date en particulier ainsi qu'un créneau horaire pour ce jour.
 <br>
 <br>
-<insérer image>
+![dispo par date](https://i.imgur.com/JINSm11.png)
 <br>
 _Disponibilités non récurrentes de la page des disponibilités du vacataire du site Vacat'O._
 ## Matières
