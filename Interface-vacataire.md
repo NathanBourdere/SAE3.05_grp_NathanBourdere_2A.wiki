@@ -2,7 +2,7 @@
 Après vous être connecté, vous arriverez directement sur cette page :
 <br>
 <br>
-![menu vacataire](https://i.imgur.com/HV6NVvs.png)
+![menu vacataire](https://i.imgur.com/7ObFswm.png)
 <br>
 _Vue du menu vacataire du site Vacat'O._
 <br>
@@ -51,3 +51,18 @@ En cliquant sur le bouton "Modifier ses matières" du menu, vous serez redirigé
 ![matières](https://i.imgur.com/4GZkv1a.png)
 <br>
 _Vue de la page de consultation, de modification et d'ajout des matières du vacataire du site Vacat'O._
+## Consulter les cours
+En cliquant sur le bouton "Voir mes assignations", vous tomberez sur une nouvelle page, face à la liste de tous les cours. Vous pourrez profiter de cette page pour prendre connaissance des cours et de leur responsable.
+<br>
+<br>
+![cours](https://i.imgur.com/4fgg66B.png)
+<br>
+_Vue vacataire de la page des cours du site Vacat'O._
+<br>
+<br>
+Vous pourrez aussi prendre connaissance à quel cours vous avez été assigné en regardant la dernière colonne de chaque ligne.
+<br>
+<br>
+![cours](https://i.imgur.com/Xcz6M12.png)
+<br>
+_Vue vacataire de la page des cours du site Vacat'O._
